@@ -1,0 +1,6 @@
+dist/
+.gradle/
+build/
+app/build/
+app/src/main/assets/
+__pycache__/
